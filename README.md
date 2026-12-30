@@ -8,7 +8,7 @@ Java 8 互換を対象に、Maven でビルドします。ローカル作業に�
 
 ```sh
 mvn package
-java -jar target/miku-jtd2md-0.1.0-SNAPSHOT.jar sample.jtd --out result/sample.md --assets-dir result/images --summary-out result/summary.txt
+java -jar target/miku-jtd2md-0.7.0.jar sample.jtd --out result/sample.md --assets-dir result/images --summary-out result/summary.txt
 ```
 
 既存の出力ファイルは上書きしません。本文の Markdown だけが必要な場合は `--front-matter exclude` を付けます。
@@ -16,5 +16,5 @@ java -jar target/miku-jtd2md-0.1.0-SNAPSHOT.jar sample.jtd --out result/sample.m
 `--out` と `--summary-out` にはファイル名まで指定します。標準出力に書くときは `--out` を省略してください。`--out -` はカレントディレクトリに `-` というファイルを作ります。ハイフンで始まる出力名は `--out=-result.md`、入力名は `--` の後に指定できます。
 
 ```sh
-java -jar target/miku-jtd2md-0.1.0-SNAPSHOT.jar --out=-result.md -- -input.jtd
+java -jar target/miku-jtd2md-0.7.0.jar --out=-result.md -- -input.jtd
 ```
