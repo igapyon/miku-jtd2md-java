@@ -33,7 +33,7 @@ public final class Cli {
             return;
         }
         String version = Cli.class.getPackage().getImplementationVersion();
-        if (version == null) version = "0.1.0-SNAPSHOT";
+        if (version == null) version = "0.7.0";
         if (args.length == 1 && args[0].equals("--version")) {
             System.out.println("miku-jtd2md " + version);
             return;
